@@ -23,35 +23,38 @@
 
 ## 界面截图
 
-更新于 2026-11-05，展示 v1.1.32 的 Android、桌面版和 TV 版界面。截图由当前版本的 Flutter 组件使用本地示例内容渲染，实际媒体与账号数据以使用时为准。点击图片可查看原图，详细来源见[图片说明](docs/previews/README.md)。
+更新于 2026-11-30，展示 Android 真机与 macOS 后台运行时的实际界面，包含在线搜索、影片详情、全屏播放、收藏与观看记录、设置。Android 为 v1.1.87，macOS 为当前源码 v1.1.91。点击图片可查看原图，采集方式见[图片说明](docs/previews/README.md)。
 
 <details open>
 <summary><strong>Android</strong></summary>
 
-| 首页 | 找片 | 详情 |
-| --- | --- | --- |
-| [<img src="docs/previews/android-home.png" width="240" alt="Android 首页，大幅推荐与横向最近观看">](docs/previews/android-home.png) | [<img src="docs/previews/android-search.png" width="240" alt="Android 搜索结果页面">](docs/previews/android-search.png) | [<img src="docs/previews/android-detail.png" width="240" alt="Android 影片详情，顶部播放器与播放版本">](docs/previews/android-detail.png) |
+| 首页 | 搜索 |
+| --- | --- |
+| [<img src="docs/previews/2026-11-30/android-home.jpg" width="300" alt="Android 真机首页，每日推荐、最近观看与热门片单">](docs/previews/2026-11-30/android-home.jpg) | [<img src="docs/previews/2026-11-30/android-search.jpg" width="300" alt="Android 真机跨源搜索结果">](docs/previews/2026-11-30/android-search.jpg) |
 
-| 播放 | 直播 | 我的 |
-| --- | --- | --- |
-| [<img src="docs/previews/android-player.png" width="240" alt="Android 播放页面">](docs/previews/android-player.png) | [<img src="docs/previews/android-live.png" width="240" alt="Android 竖屏直播与频道列表">](docs/previews/android-live.png) | [<img src="docs/previews/android-account.png" width="240" alt="Android 我的，直接展示观看记录与收藏">](docs/previews/android-account.png) |
+| 我的 | 设置 |
+| --- | --- |
+| [<img src="docs/previews/2026-11-30/android-account.png" width="300" alt="Android 真机我的页面，夸克账号、收藏与观看记录">](docs/previews/2026-11-30/android-account.png) | [<img src="docs/previews/2026-11-30/android-settings.png" width="300" alt="Android 真机设置页面，外观、首页频道、播放偏好与内容源">](docs/previews/2026-11-30/android-settings.png) |
+
+### 全屏播放
+
+[<img src="docs/previews/2026-11-30/android-player.png" width="960" alt="Android 真机横屏全屏播放，实际视频解码画面">](docs/previews/2026-11-30/android-player.png)
 
 </details>
 
-<details>
-<summary><strong>桌面版</strong></summary>
+<details open>
+<summary><strong>macOS</strong></summary>
 
-| 浅色 | 深色 |
-| --- | --- |
-| [<img src="docs/previews/desktop-light-home.png" width="640" alt="桌面版首页，浅色主题">](docs/previews/desktop-light-home.png) | [<img src="docs/previews/desktop-dark-home.png" width="640" alt="桌面版首页，深色主题">](docs/previews/desktop-dark-home.png) |
+### 首页
 
-</details>
+[<img src="docs/previews/2026-11-30/macos-home.png" width="960" alt="macOS 实际运行首页，侧栏分类、每日推荐与影片列表">](docs/previews/2026-11-30/macos-home.png)
 
-<details>
-<summary><strong>TV 版</strong></summary>
+### 搜索
 
-| 浅色 · 遥控器焦点 | 深色 · 遥控器焦点 |
-| --- | --- |
-| [<img src="docs/previews/android-tv-light-home.png" width="640" alt="TV 版首页，浅色主题与遥控器焦点">](docs/previews/android-tv-light-home.png) | [<img src="docs/previews/android-tv-dark-home.png" width="640" alt="TV 版首页，深色主题与遥控器焦点">](docs/previews/android-tv-dark-home.png) |
+[<img src="docs/previews/2026-11-30/macos-search.png" width="960" alt="macOS 实际在线搜索，侧边面板汇总多个来源的影片结果">](docs/previews/2026-11-30/macos-search.png)
+
+### 详情
+
+[<img src="docs/previews/2026-11-30/macos-detail.png" width="960" alt="macOS 实际影片详情，海报背景、立即播放与选集列表">](docs/previews/2026-11-30/macos-detail.png)
 
 </details>

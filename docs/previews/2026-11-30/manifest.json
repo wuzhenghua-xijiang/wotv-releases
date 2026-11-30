@@ -1,0 +1,95 @@
+{
+  "updated": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "android": {
+    "version": "1.1.87+463",
+    "model": "24094RAD4C"
+  },
+  "macos": {
+    "version": "1.1.91+471",
+    "sourceCommit": "4999746bb895b6bf6420a12f77fd56a11e3fb7e3",
+    "windowFocused": false
+  },
+  "images": [
+    {
+      "file": "android-account.png",
+      "size": [
+        1080,
+        2400
+      ],
+      "bytes": 1462721,
+      "sha256": "16cfb11c6a38877c6d605acab2dcb8c802f47c1484545f995a3c8c99406b9be2",
+      "capture": "scrcpy-mcp device screenshot"
+    },
+    {
+      "file": "android-player.png",
+      "size": [
+        2400,
+        1080
+      ],
+      "bytes": 2287082,
+      "sha256": "1b8505a96cb47c96e933e8acedbfb73080cf5ed834d773c84f00824aa00d8498",
+      "capture": "scrcpy-mcp device screenshot"
+    },
+    {
+      "file": "android-settings.png",
+      "size": [
+        1080,
+        2400
+      ],
+      "bytes": 147702,
+      "sha256": "ff64d80fbfb4ac780935b9177786478f9a82499af9cfd76e0495c3dc1bb67606",
+      "capture": "scrcpy-mcp device screenshot"
+    },
+    {
+      "file": "macos-detail.png",
+      "size": [
+        1440,
+        900
+      ],
+      "bytes": 576459,
+      "sha256": "33ddff9fe9ff58be81b10727a502c5bdc6631e60101645cb7002f9a3522f69dd",
+      "capture": "ScreenCaptureKit background native window"
+    },
+    {
+      "file": "macos-home.png",
+      "size": [
+        1440,
+        900
+      ],
+      "bytes": 1217522,
+      "sha256": "ecf957c7094873d31e36e8a35d2e988957a9dae734c4bec01ddb9c3b2c045527",
+      "capture": "ScreenCaptureKit background native window"
+    },
+    {
+      "file": "macos-search.png",
+      "size": [
+        1440,
+        900
+      ],
+      "bytes": 417197,
+      "sha256": "d0f3ccf227205ebd2499ea4627504d6653fed0cabf1a83c2bc2873ad96a024ec",
+      "capture": "ScreenCaptureKit background native window"
+    },
+    {
+      "file": "android-home.jpg",
+      "size": [
+        576,
+        1280
+      ],
+      "bytes": 79673,
+      "sha256": "dabf6212e77325b2aef76365c62680664a6e48ac4f199524812becb1fd612fc2",
+      "capture": "scrcpy-mcp stream"
+    },
+    {
+      "file": "android-search.jpg",
+      "size": [
+        576,
+        1280
+      ],
+      "bytes": 68647,
+      "sha256": "4aff83bc2a8ea56adc073c4ef7713480950f17a7e23138c34e6e194f16a25dc1",
+      "capture": "scrcpy-mcp stream"
+    }
+  ]
+}
