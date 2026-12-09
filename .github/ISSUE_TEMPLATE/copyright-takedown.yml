@@ -1,0 +1,45 @@
+name: 版权投诉与下架申请
+description: 提交影片或链接的权利投诉，维护者将尽快核实并处理。
+title: "[版权投诉] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。Issue 公开可见，请勿填写证件号码、电话、住址或其他敏感信息。
+        请将身份证明、联系方式、地址和授权材料发送至 2483821509@qq.com，并注明 Issue 编号。
+        处理流程见 [版权保护与权利投诉处理](https://github.com/wuzhenghua-xijiang/wotv-releases/blob/main/COPYRIGHT.md)。
+  - type: input
+    id: work
+    attributes:
+      label: 作品名称
+      description: 请填写影片、剧集或其他作品名称及年份。
+    validations:
+      required: true
+  - type: input
+    id: douban
+    attributes:
+      label: 豆瓣条目链接或 ID
+      description: 若暂无豆瓣条目，请提供别名、年份或其他可定位资料。
+    validations:
+      required: false
+  - type: textarea
+    id: location
+    attributes:
+      label: 被投诉内容的位置
+      description: 请描述应用中的来源和页面，提供能准确定位内容或链接的信息。
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: 权利与侵权情况说明
+      description: 请说明你的权利关系、认为侵权的原因以及请求采取的措施。敏感证明材料请通过邮件发送。
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 确认
+      options:
+        - label: 我已阅读投诉处理说明，提交的信息真实准确，并会通过邮件提供必要的身份、联系方式和权利证明。
+          required: true

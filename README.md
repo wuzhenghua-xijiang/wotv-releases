@@ -10,6 +10,12 @@
 
 本质是为了解决tvbox的桌面UI难看且不支持多端的问题才进行的ai生成.
 
+## 版权保护
+
+沃TV尊重著作权及其他合法权益。权利人或授权代理人可通过 [版权投诉 Issue](https://github.com/wuzhenghua-xijiang/wotv-releases/issues/new?template=copyright-takedown.yml) 或邮件 2483821509@qq.com 反馈，我们会尽快核实并依法处理。敏感身份和权利证明材料请通过邮件提交。
+
+详细流程见 [版权保护与权利投诉处理](COPYRIGHT.md)，经核实的应用内下架记录见 [known.json](known.json)。
+
 ## 下载
 
 | 系统 | 安装包 | 下载入口 |
