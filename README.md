@@ -12,7 +12,7 @@
 
 ## 版权保护
 
-沃TV尊重著作权及其他合法权益。内置内容源参考 GitHub 等公开渠道中第三方分享的配置和接口，相关出处记录在应用的来源配置中。权利人或授权代理人可通过 [版权投诉 Issue](https://github.com/wuzhenghua-xijiang/wotv-releases/issues/new?template=copyright-takedown.yml) 反馈作品、来源配置或链接的权利问题，我们会尽快核实并依法处理。需要提交敏感证明材料时，请与维护者协商提交方式。
+沃TV尊重著作权及其他合法权益。内置内容源参考 GitHub 等公开渠道中第三方分享的配置和接口，相关出处记录在应用的来源配置中。权利人或授权代理人可通过 [版权投诉 Issue](https://github.com/wuzhenghua-xijiang/wotv-releases/issues/new?template=copyright-takedown.yml) 或邮件 2483821509@qq.com 反馈作品、来源配置或链接的权利问题，我们会尽快核实并依法处理。敏感身份和权利证明材料请通过邮件提交，并注明 Issue 编号。
 
 详细流程见 [版权保护与权利投诉处理](COPYRIGHT.md)，经核实的应用内下架记录见 [known.json](known.json)。
 
