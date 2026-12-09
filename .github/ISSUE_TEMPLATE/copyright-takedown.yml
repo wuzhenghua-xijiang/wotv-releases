@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         感谢反馈。Issue 公开可见，请勿填写证件号码、电话、住址或其他敏感信息。
-        请将身份证明、联系方式、地址和授权材料发送至 2483821509@qq.com，并注明 Issue 编号。
+        需要提交身份证明、联系方式、地址或授权材料时，请与维护者协商提交方式。
         处理流程见 [版权保护与权利投诉处理](https://github.com/wuzhenghua-xijiang/wotv-releases/blob/main/COPYRIGHT.md)。
   - type: input
     id: work
@@ -33,7 +33,7 @@ body:
     id: explanation
     attributes:
       label: 权利与侵权情况说明
-      description: 请说明你的权利关系、认为侵权的原因以及请求采取的措施。敏感证明材料请通过邮件发送。
+      description: 请说明你的权利关系、认为侵权的原因以及请求采取的措施。敏感证明材料的提交方式请与维护者协商。
     validations:
       required: true
   - type: checkboxes
@@ -41,5 +41,5 @@ body:
     attributes:
       label: 确认
       options:
-        - label: 我已阅读投诉处理说明，提交的信息真实准确，并会通过邮件提供必要的身份、联系方式和权利证明。
+        - label: 我已阅读投诉处理说明，提交的信息真实准确，并愿意按协商方式提供必要的身份、联系方式和权利证明。
           required: true
