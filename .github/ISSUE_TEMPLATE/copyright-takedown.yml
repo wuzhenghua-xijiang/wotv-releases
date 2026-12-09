@@ -11,8 +11,8 @@ body:
   - type: input
     id: work
     attributes:
-      label: 作品名称
-      description: 请填写影片、剧集或其他作品名称及年份。
+      label: 作品或来源名称
+      description: 请填写影片、剧集、来源配置、接口或代码的名称。影片请尽量注明年份。
     validations:
       required: true
   - type: input
@@ -26,7 +26,7 @@ body:
     id: location
     attributes:
       label: 被投诉内容的位置
-      description: 请描述应用中的来源和页面，提供能准确定位内容或链接的信息。
+      description: 请描述应用中的来源、配置或页面，提供能准确定位内容或链接的信息。涉及配置或代码时请提供原始作品链接。
     validations:
       required: true
   - type: textarea
