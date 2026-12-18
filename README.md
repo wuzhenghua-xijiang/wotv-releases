@@ -69,3 +69,7 @@
 [<img src="docs/previews/2026-11-30/macos-detail.png" width="960" alt="macOS 实际影片详情，海报背景、立即播放与选集列表">](docs/previews/2026-11-30/macos-detail.png)
 
 </details>
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=wuzhenghua-xijiang/wotv-releases&type=Date)](https://www.star-history.com/#wuzhenghua-xijiang/wotv-releases&Date)
