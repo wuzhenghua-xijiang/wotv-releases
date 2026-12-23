@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="docs/previews/wotv.png" width="88" alt="沃TV 图标">
+  <img src="docs/previews/wotv.png" width="88" alt="悠视界 图标">
 </p>
 
-# 沃TV · WoTV
+# 悠视界 · WoTV
 
 > [!IMPORTANT]
 > **强烈建议所有 1.1.x 用户尽快更新至 1.2.x 版本。**
 >
 > [前往下载最新版本](https://github.com/wuzhenghua-xijiang/wotv-releases/releases/latest)
 
-沃TV 是一款基于 Flutter 的跨平台影视客户端，支持 Android 手机和平板、Android TV、iPhone / iPad、macOS 和 Windows。提供跨源搜索、剧集选择、收藏与播放记录、夸克网盘播放，并针对触控、键鼠和电视遥控器适配界面。
+悠视界 是一款基于 Flutter 的跨平台影视客户端，支持 Android 手机和平板、Android TV、iPhone / iPad、macOS 和 Windows。提供跨源搜索、剧集选择、收藏与播放记录、夸克网盘播放，并针对触控、键鼠和电视遥控器适配界面。
 
-本仓库提供沃TV的安装包、应用更新清单和界面截图。
+本仓库提供悠视界的安装包、应用更新清单和界面截图。
 
 本质是为了解决tvbox的桌面UI难看且不支持多端的问题才进行的ai生成.
 
 ## 版权保护
 
-沃TV尊重著作权及其他合法权益。内置内容源参考 GitHub 等公开渠道中第三方分享的配置和接口，相关出处记录在应用的来源配置中。权利人或授权代理人可通过 [版权投诉 Issue](https://github.com/wuzhenghua-xijiang/wotv-releases/issues/new?template=copyright-takedown.yml) 或邮件 2483821509@qq.com 反馈作品、来源配置或链接的权利问题，我们会尽快核实并依法处理。敏感身份和权利证明材料请通过邮件提交，并注明 Issue 编号。
+悠视界尊重著作权及其他合法权益。内置内容源参考 GitHub 等公开渠道中第三方分享的配置和接口，相关出处记录在应用的来源配置中。权利人或授权代理人可通过 [版权投诉 Issue](https://github.com/wuzhenghua-xijiang/wotv-releases/issues/new?template=copyright-takedown.yml) 或邮件 2483821509@qq.com 反馈作品、来源配置或链接的权利问题，我们会尽快核实并依法处理。敏感身份和权利证明材料请通过邮件提交，并注明 Issue 编号。
 
 详细流程见 [版权保护与权利投诉处理](COPYRIGHT.md)，经核实的应用内下架记录见 [known.json](known.json)。
 
