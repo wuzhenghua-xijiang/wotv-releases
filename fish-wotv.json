@@ -1,11 +1,11 @@
 {
   "name": "悠视界",
-  "icon": "https://raw.githubusercontent.com/wuzhenghua-xijiang/wotv-releases/main/docs/previews/wotv.png",
+  "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/wuzhenghua-xijiang/wotv-releases/main/docs/previews/wotv.png",
   "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
   "sites": [
     {
       "key": "Douban",
-      "name": "豆瓣",
+      "name": "悠视界",
       "type": 3,
       "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
       "searchable": 0,
