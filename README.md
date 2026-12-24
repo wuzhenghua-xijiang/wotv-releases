@@ -36,7 +36,7 @@
 
 ## TVBox 接口
 
-本接口开放给其它 TVBox 类应用导入使用。客户端需支持 `type=3` JavaScript 爬虫和站点独立 JAR。
+本接口开放给其它 TVBox 类应用导入使用。导入端需支持根级 `spider` 运行时、`type=3` JavaScript 爬虫和站点 `jar` 扩展。
 
 在应用的「设置 → 配置地址 / 接口地址」中粘贴下面的地址并保存。
 
@@ -46,13 +46,8 @@
 https://gh-proxy.com/https://raw.githubusercontent.com/wuzhenghua-xijiang/wotv-releases/main/fish-wotv.json
 ```
 
-### GitHub 直连地址
 
-```text
-https://raw.githubusercontent.com/wuzhenghua-xijiang/wotv-releases/main/fish-wotv.json
-```
-
-当前配置包含 33 个站点，配套的 `wotv-source.js` 与 `wotv-api.jar` 由 v1.2.15 Release 提供，客户端会按配置中的地址加载。可查看[接口配置](fish-wotv.json)、[固定版本接口](https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/fish-wotv.json)及[配套附件](https://github.com/wuzhenghua-xijiang/wotv-releases/releases/tag/v1.2.15)。
+当前配置包含 33 个站点。顶层 `spider` 提供爬虫运行时，各站点的 `jar` 提供对应扩展。可查看[接口配置](fish-wotv.json)。
 
 ## 界面截图
 
