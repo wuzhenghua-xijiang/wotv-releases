@@ -11,7 +11,7 @@
 
 悠视界 是一款基于 Flutter 的跨平台影视客户端，支持 Android 手机和平板、Android TV、iPhone / iPad、macOS 和 Windows。提供跨源搜索、剧集选择、收藏与播放记录、夸克网盘播放，并针对触控、键鼠和电视遥控器适配界面。
 
-本仓库提供悠视界的安装包、应用更新清单和界面截图。
+本仓库提供悠视界的安装包、应用更新清单、TVBox 接口和界面截图。
 
 欢迎通过 Telegram 交流使用体验、反馈问题和获取更新信息。[@wotvlastest](https://t.me/wotvlastest)
 
@@ -33,6 +33,26 @@
 | Windows | x64 ZIP | [历史版本](https://github.com/wuzhenghua-xijiang/wotv-releases/releases) |
 
 当前最新发布提供 Android 和 macOS 安装包。iOS / iPadOS、Windows 请在历史版本中查找对应附件；iOS 安装范围由该版本的签名决定。
+
+## TVBox 接口
+
+本接口开放给其它 TVBox 类应用导入使用。客户端需支持 `type=3` JavaScript 爬虫和站点独立 JAR。
+
+在应用的「设置 → 配置地址 / 接口地址」中粘贴下面的地址并保存。
+
+### 加速导入地址
+
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/wuzhenghua-xijiang/wotv-releases/main/fish-wotv.json
+```
+
+### GitHub 直连地址
+
+```text
+https://raw.githubusercontent.com/wuzhenghua-xijiang/wotv-releases/main/fish-wotv.json
+```
+
+当前配置包含 33 个站点，配套的 `wotv-source.js` 与 `wotv-api.jar` 由 v1.2.15 Release 提供，客户端会按配置中的地址加载。可查看[接口配置](fish-wotv.json)、[固定版本接口](https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/fish-wotv.json?v=cf8dd2517dc2d528)及[配套附件](https://github.com/wuzhenghua-xijiang/wotv-releases/releases/tag/v1.2.15)。
 
 ## 界面截图
 

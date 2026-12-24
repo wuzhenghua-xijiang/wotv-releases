@@ -1,0 +1,970 @@
+{
+  "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+  "sites": [
+    {
+      "key": "Douban",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "indexs": 1,
+      "ext": {
+        "name": "豆瓣",
+        "catalogHome": true,
+        "catalogJar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+        "catalogOptions": {
+          "home": {
+            "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
+            "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
+          }
+        }
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 30
+    },
+    {
+      "key": "wogg",
+      "name": "玩偶哥哥",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "quarkOnly": true,
+        "qualityScore": 100.0,
+        "qualityAuditedAt": "2026-09-01",
+        "qualitySamples": 9,
+        "playbackValidated": "9/9",
+        "fourKValidated": true,
+        "fourKValidatedAt": "2026-09-01",
+        "fourKSampleCount": 9,
+        "fourKHits": 8,
+        "fourKMaximumResolution": "3840x2160",
+        "profile": "wogg",
+        "originalApi": "builtin://wogg",
+        "name": "玩偶哥哥",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_melost",
+      "name": "影盘社｜4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "profile": "melost_cloud",
+        "site": [
+          "https://www.melost.cn"
+        ],
+        "quarkOnly": true,
+        "qualityScore": 77.9,
+        "qualityAuditedAt": "2026-09-01",
+        "qualitySamples": 9,
+        "playbackValidated": "8/9",
+        "fourKValidated": true,
+        "fourKValidatedAt": "2026-09-01",
+        "fourKSampleCount": 9,
+        "fourKHits": 7,
+        "fourKMaximumResolution": "3840x2160",
+        "provenance": "https://github.com/fish2018/pansou/blob/ec1429fa4ab1ecee637f3c295a1714ab3868c3d4/plugin/melost/melost.go",
+        "originalApi": "builtin://cloud-html",
+        "name": "影盘社｜4K",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_panss",
+      "name": "盘搜搜｜4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "profile": "panss_api",
+        "site": [
+          "https://panss.dpdns.org"
+        ],
+        "quarkOnly": true,
+        "qualityScore": 96.0,
+        "qualityAuditedAt": "2026-09-01",
+        "qualitySamples": 9,
+        "playbackValidated": "9/9",
+        "fourKValidated": true,
+        "fourKValidatedAt": "2026-09-01",
+        "fourKSampleCount": 9,
+        "fourKHits": 8,
+        "fourKMaximumResolution": "3840x2160",
+        "provenance": "https://github.com/sdu-lifei/telegram_res_search/tree/40d004ef9773dc59441787d009d464ef82a7c4e4",
+        "originalApi": "builtin://cloud-html",
+        "name": "盘搜搜｜4K",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_slowread",
+      "name": "慢读｜4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "profile": "slowread_cloud",
+        "site": [
+          "https://so.slowread.net"
+        ],
+        "quarkOnly": true,
+        "qualityScore": 85.3,
+        "qualityAuditedAt": "2026-09-01",
+        "qualitySamples": 9,
+        "playbackValidated": "8/9",
+        "fourKValidated": true,
+        "fourKValidatedAt": "2026-09-01",
+        "fourKSampleCount": 9,
+        "fourKHits": 7,
+        "fourKMaximumResolution": "3840x2160",
+        "provenance": "https://github.com/XG2020/pan_search_plugin/blob/e516960030077e521f630022ed574a3fa7f5bb37/__init__.py",
+        "originalApi": "builtin://cloud-html",
+        "name": "慢读｜4K",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_feikuai",
+      "name": "飞快｜4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "profile": "feikuai_cloud",
+        "site": [
+          "https://feikuai.tv"
+        ],
+        "quarkOnly": true,
+        "qualityScore": 96.0,
+        "qualityAuditedAt": "2026-09-01",
+        "qualitySamples": 9,
+        "playbackValidated": "9/9",
+        "fourKValidated": true,
+        "fourKValidatedAt": "2026-09-01",
+        "fourKSampleCount": 9,
+        "fourKHits": 6,
+        "fourKMaximumResolution": "3840x2160",
+        "provenance": "https://github.com/accvoid/rptv/blob/48d3d11cc38f51914c96d9c9c9454c34fdd11d4/alantang1977/py/%E9%A3%9E%E5%BF%AB_pan.py",
+        "originalApi": "builtin://cloud-html",
+        "name": "飞快｜4K",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_panxiaozi",
+      "name": "盘小子｜4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "profile": "panxiaozi_cloud",
+        "site": [
+          "https://pan.xiaozi.cc"
+        ],
+        "quarkOnly": true,
+        "qualityScore": 80.2,
+        "qualityAuditedAt": "2026-09-01",
+        "qualitySamples": 9,
+        "playbackValidated": "7/9",
+        "fourKValidated": true,
+        "fourKValidatedAt": "2026-09-01",
+        "fourKSampleCount": 9,
+        "fourKHits": 6,
+        "fourKMaximumResolution": "3840x2160",
+        "provenance": "https://github.com/towelong/panxiaozi/tree/aa8b06ed525295453873ffae4265f430c3a6def4",
+        "originalApi": "builtin://cloud-html",
+        "name": "盘小子｜4K",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_yingso",
+      "name": "影搜｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "yingso_cloud",
+        "site": [
+          "https://ysapi.yingso.fun"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-28",
+        "qualitySamples": 12,
+        "searchValidated": "12/12",
+        "hdValidated": "11/12",
+        "qualityTier": "primary",
+        "provenance": "https://ysapi.yingso.fun",
+        "originalApi": "builtin://cloud-html",
+        "name": "影搜｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_vcsoso",
+      "name": "VC搜搜｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "vcsoso_cloud",
+        "site": [
+          "https://vcsoso.com"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-28",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "11/12",
+        "qualityTier": "primary",
+        "provenance": "https://vcsoso.com",
+        "originalApi": "builtin://cloud-html",
+        "name": "VC搜搜｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_haitunsou",
+      "name": "海豚搜｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "haitunsou_cloud",
+        "site": [
+          "https://www.haitunsou.com"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-28",
+        "qualitySamples": 12,
+        "searchValidated": "12/12",
+        "hdValidated": "12/12",
+        "qualityTier": "primary",
+        "provenance": "https://www.haitunsou.com",
+        "originalApi": "builtin://cloud-html",
+        "name": "海豚搜｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_meitizy",
+      "name": "美体资源｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "meitizy_cloud",
+        "site": [
+          "https://apis.451024.xyz"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-28",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "10/12",
+        "qualityTier": "primary",
+        "provenance": "https://apis.451024.xyz",
+        "originalApi": "builtin://cloud-html",
+        "name": "美体资源｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_jupansou",
+      "name": "聚盘搜｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "jupansou_cloud",
+        "site": [
+          "https://dyuzi.com"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-28",
+        "qualitySamples": 12,
+        "searchValidated": "12/12",
+        "hdValidated": "12/12",
+        "qualityTier": "primary",
+        "provenance": "https://dyuzi.com",
+        "originalApi": "builtin://cloud-html",
+        "name": "聚盘搜｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_ouge",
+      "name": "欧歌｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "ouge_cloud",
+        "site": [
+          "https://woog.nxog.eu.org"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-28",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "9/12",
+        "qualityTier": "primary",
+        "provenance": "https://woog.nxog.eu.org",
+        "originalApi": "builtin://cloud-html",
+        "name": "欧歌｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_shayang",
+      "name": "快映｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "maccms_cloud",
+        "site": [
+          "http://xsayang.fun"
+        ],
+        "maccmsSearchByPath": true,
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-29",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "9/12",
+        "qualityTier": "primary",
+        "searchMaxMs": 1067,
+        "detailMaxMs": 2560,
+        "provenance": "http://xsayang.fun",
+        "originalApi": "builtin://cloud-html",
+        "name": "快映｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_huban",
+      "name": "虎斑｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "maccms_cloud",
+        "site": [
+          "http://xhban.xyz"
+        ],
+        "maccmsSearchByPath": true,
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-09-29",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "9/12",
+        "qualityTier": "primary",
+        "searchMaxMs": 1046,
+        "detailMaxMs": 2625,
+        "provenance": "http://xhban.xyz",
+        "originalApi": "builtin://cloud-html",
+        "name": "虎斑｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_buerchen",
+      "name": "不二尘｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "buerchen_cloud",
+        "site": [
+          "https://buerchen.top"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-10-12",
+        "qualitySamples": 12,
+        "searchValidated": "10/12",
+        "hdValidated": "10/12",
+        "qualityTier": "primary",
+        "searchMaxMs": 593,
+        "detailMaxMs": 1813,
+        "provenance": "https://github.com/fish2018/pansou/blob/221665fb2c9279f22af4684ea2d8c0c331eac1cc/plugin/buerchen/buerchen.go",
+        "originalApi": "builtin://cloud-html",
+        "name": "不二尘｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_lingji",
+      "name": "凌姬｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "lingji_cloud",
+        "site": [
+          "https://web5.mukaku.com"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-10-12",
+        "qualitySamples": 12,
+        "searchValidated": "10/12",
+        "hdValidated": "10/12",
+        "qualityTier": "primary",
+        "searchMaxMs": 2336,
+        "detailMaxMs": 2038,
+        "provenance": "https://github.com/fish2018/pansou/blob/221665fb2c9279f22af4684ea2d8c0c331eac1cc/plugin/lingjisp/lingjisp.go",
+        "originalApi": "builtin://cloud-html",
+        "name": "凌姬｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_xiaokupan",
+      "name": "小酷盘｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "xiaokupan_cloud",
+        "site": [
+          "https://xiaokupan.com"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-10-12",
+        "qualitySamples": 12,
+        "searchValidated": "12/12",
+        "hdValidated": "10/12",
+        "qualityTier": "primary",
+        "searchMaxMs": 2002,
+        "detailMaxMs": 2609,
+        "provenance": "https://github.com/fish2018/pansou/blob/221665fb2c9279f22af4684ea2d8c0c331eac1cc/plugin/xiaokupan/xiaokupan.go",
+        "originalApi": "builtin://cloud-html",
+        "name": "小酷盘｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_yunso",
+      "name": "小云｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "yunso_cloud",
+        "site": [
+          "https://www.yunso.net"
+        ],
+        "quarkOnly": true,
+        "minimumResolution": 1080,
+        "qualityAuditedAt": "2026-10-13",
+        "qualitySamples": 12,
+        "searchValidated": "12/12",
+        "hdValidated": "11/12",
+        "qualityTier": "primary",
+        "searchMaxMs": 1479,
+        "detailMaxMs": 4141,
+        "provenance": "https://github.com/sxsxhhi/juicePans/blob/561a4cb8776fa98eb1c2fe1618b21af992cdd79a/search.py",
+        "originalApi": "builtin://cloud-html",
+        "name": "小云｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_quarkres",
+      "name": "QuarkRes｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "quarkres_cloud",
+        "site": [
+          "https://squark.cc.cd"
+        ],
+        "quarkOnly": true,
+        "qualityStatus": "pending-12-title-and-playback-validation",
+        "qualitySamples": 12,
+        "searchValidated": "5/12",
+        "requestValidated": "12/12",
+        "provenance": "https://github.com/fish2018/pansou/blob/6665804f2715ceb5b12543e4c929da5df61d59f7/plugin/quarkres/quarkres.go",
+        "originalApi": "builtin://cloud-html",
+        "name": "QuarkRes｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_pansovip",
+      "name": "盘搜VIP｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "pansovip_cloud",
+        "site": [
+          "https://www.panso.vip"
+        ],
+        "quarkOnly": true,
+        "qualityStatus": "pending-12-title-and-playback-validation",
+        "qualityAuditedAt": "2026-12-17",
+        "qualitySamples": 12,
+        "searchValidated": "8/12",
+        "hdValidated": "8/12",
+        "mediaReadValidated": "8/12",
+        "provenance": "https://www.panso.vip/",
+        "originalApi": "builtin://cloud-html",
+        "name": "盘搜VIP｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_psou",
+      "name": "PSou｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "psou_cloud",
+        "site": [
+          "https://psou.xyz"
+        ],
+        "quarkOnly": true,
+        "qualityAuditedAt": "2026-12-03",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "11/12",
+        "mediaReadValidated": "11/12",
+        "provenance": "https://github.com/298fjp/Pansou/blob/2832f923a406bee76989d2e7ba291b657de22592/README.md",
+        "originalApi": "builtin://cloud-html",
+        "name": "PSou｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_mikuclub",
+      "name": "MikuClub｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "mikuclub_cloud",
+        "site": [
+          "https://www.mikuclub.uk"
+        ],
+        "quarkOnly": true,
+        "qualityStatus": "pending-live-audit",
+        "provenance": "https://github.com/fish2018/pansou/blob/221665fb2c9279f22af4684ea2d8c0c331eac1cc/plugin/mikuclub/mikuclub.go",
+        "originalApi": "builtin://cloud-html",
+        "name": "MikuClub｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_pan365",
+      "name": "Pan365｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "pan365_cloud",
+        "site": [
+          "https://pan.365wp.top"
+        ],
+        "quarkOnly": true,
+        "qualityStatus": "pending-file-and-playback-validation",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "originalApi": "builtin://cloud-html",
+        "name": "Pan365｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_wangpansou_net",
+      "name": "网盘搜.net｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "wangpansou_net_cloud",
+        "site": [
+          "https://wangpansou.net"
+        ],
+        "quarkOnly": true,
+        "qualityStatus": "pending-file-and-playback-validation",
+        "qualitySamples": 12,
+        "searchValidated": "9/12",
+        "originalApi": "builtin://cloud-html",
+        "name": "网盘搜.net｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_aipan",
+      "name": "AiPan｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "aipan_cloud",
+        "site": [
+          "https://www.aipan.me"
+        ],
+        "quarkOnly": true,
+        "qualityStatus": "pending-file-and-playback-validation",
+        "qualitySamples": 12,
+        "searchValidated": "7/12",
+        "originalApi": "builtin://cloud-html",
+        "name": "AiPan｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_qixipan_iphc",
+      "name": "七喜七夕 + 火车｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "wordpress_cloud",
+        "site": [
+          "https://qixipan.com",
+          "https://iphc.cn"
+        ],
+        "quarkOnly": true,
+        "structuredPostTitles": true,
+        "mergeCatalogResults": true,
+        "qualityAuditedAt": "2026-11-23",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "10/12",
+        "fourKValidated": true,
+        "fourKMaximumResolution": "3840x2160",
+        "originalApi": "builtin://cloud-html",
+        "name": "七喜七夕 + 火车｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_leo_jiaopan",
+      "name": "Leo资源 + 交个盘友｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "telegram_quark_cloud",
+        "site": [
+          "https://telegram.me/s/leoziyuan",
+          "https://telegram.me/s/Netdisk_Movies",
+          "https://jiaogepanyou.com"
+        ],
+        "wordpressSupplementSites": [
+          "https://jiaogepanyou.com"
+        ],
+        "quarkOnly": true,
+        "qualityAuditedAt": "2026-11-23",
+        "qualitySamples": 12,
+        "searchValidated": "12/12",
+        "hdValidated": "11/12",
+        "fourKValidated": true,
+        "fourKMaximumResolution": "3840x2160",
+        "originalApi": "builtin://cloud-html",
+        "name": "Leo资源 + 交个盘友｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_yunkubao_boke",
+      "name": "云库宝 + 泊客｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "yunkubao_cloud",
+        "site": [
+          "https://yunkubao.com",
+          "https://366.me"
+        ],
+        "wordpressSupplementSites": [
+          "https://366.me"
+        ],
+        "quarkOnly": true,
+        "qualityAuditedAt": "2026-11-23",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "10/12",
+        "fourKValidated": true,
+        "fourKMaximumResolution": "3840x2160",
+        "originalApi": "builtin://cloud-html",
+        "name": "云库宝 + 泊客｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_xiangxiu_zuidouyin",
+      "name": "香秀频道 + 醉都音｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "telegram_quark_cloud",
+        "site": [
+          "https://telegram.me/s/XiangxiuNBB",
+          "https://telegram.me/s/yunpanx",
+          "https://telegram.me/s/TG654TG",
+          "https://telegram.me/s/jzmm_123pan",
+          "https://telegram.me/s/ucquark",
+          "https://zuidouyin.com"
+        ],
+        "wordpressSupplementSites": [
+          "https://zuidouyin.com"
+        ],
+        "quarkOnly": true,
+        "qualityAuditedAt": "2026-11-23",
+        "qualitySamples": 12,
+        "searchValidated": "11/12",
+        "hdValidated": "10/12",
+        "fourKValidated": true,
+        "fourKMaximumResolution": "3840x2160",
+        "originalApi": "builtin://cloud-html",
+        "name": "香秀频道 + 醉都音｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_wangpansou_com",
+      "name": "网盘搜 + 电影云集｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "wangpansou_cloud",
+        "site": [
+          "https://www.wangpansou.com",
+          "https://dyyjpro.com"
+        ],
+        "wordpressSupplementSites": [
+          "https://dyyjpro.com"
+        ],
+        "quarkOnly": true,
+        "qualityAuditedAt": "2026-11-23",
+        "qualitySamples": 12,
+        "searchValidated": "12/12",
+        "hdValidated": "11/12",
+        "fourKValidated": true,
+        "fourKMaximumResolution": "3840x2160",
+        "originalApi": "builtin://cloud-html",
+        "name": "网盘搜 + 电影云集｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "cloud_xiaoqiang",
+      "name": "小强资源站｜夸克",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "profile": "xiaoqiang_cloud",
+        "site": [
+          "https://xiaoqiang.it.com"
+        ],
+        "quarkOnly": true,
+        "qualityStatus": "pending-playback-validation",
+        "provenance": "https://xiaoqiang.it.com/search.html",
+        "originalApi": "builtin://cloud-html",
+        "name": "小强资源站｜夸克",
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 60
+    },
+    {
+      "key": "wotv_quark_account",
+      "name": "沃TV夸克账号",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-source.js?v=93e2143d8aad1c81",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "ext": {
+        "name": "沃TV夸克账号",
+        "originalApi": "builtin://wotv-quark-account",
+        "configurator": true,
+        "relayUrl": "https://wotv-pan-reshare-d2eqhk332ef7391-1256167689.ap-shanghai.app.tcloudbase.com/quark-relay"
+      },
+      "jar": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/wotv-api.jar?v=a5404a44e10aaa17",
+      "timeout": 30
+    }
+  ],
+  "parses": [],
+  "flags": []
+}
