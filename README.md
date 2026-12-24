@@ -13,6 +13,8 @@
 
 本仓库提供悠视界的安装包、应用更新清单和界面截图。
 
+欢迎通过 Telegram 交流使用体验、反馈问题和获取更新信息。[@wotvlastest](https://t.me/wotvlastest)
+
 本质是为了解决tvbox的桌面UI难看且不支持多端的问题才进行的ai生成.
 
 ## 版权保护
