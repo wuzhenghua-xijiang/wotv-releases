@@ -7,7 +7,7 @@
 > [!IMPORTANT]
 > **强烈建议所有 1.1.x 用户尽快更新至 1.2.x 版本。**
 >
-> 已支持 UC 网盘会员、百度网盘会员和夸克会员。**目前夸克会员的使用体验最佳。**
+> 🟢 已支持 UC 网盘会员、百度网盘会员和夸克会员。**目前夸克会员的使用体验最佳。**
 >
 > [前往下载最新版本](https://github.com/wuzhenghua-xijiang/wotv-releases/releases/latest)
 
